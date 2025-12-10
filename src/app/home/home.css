@@ -1,0 +1,89 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa; 
+}
+.navbar {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.text-danger {
+  color: #e23744 !important; /* Zomato Red */
+  font-style: italic;
+  font-size: 1.8rem;
+}
+
+.nav-link {
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #e23744 !important;
+}
+
+.dropdown-item:active {
+  background-color: #e23744;
+}
+
+/* LEFT SIDEBAR */
+.col-md-2.bg-light {
+  background-color: #ffffff !important;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.form-check-input:checked {
+  background-color: #e23744;
+  border-color: #e23744;
+}
+
+.form-check-label {
+  cursor: pointer;
+  color: #4f4f4f;
+}
+
+/* (CAROUSEL) */
+#zomatoCarousel {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  border: none !important; 
+}
+
+.carousel-caption {
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding-bottom: 30px;
+}
+
+/* RIGHT SIDEBAR */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.btn-dark {
+  background-color: #1c1c1c;
+}
+
+/* UTILITY */
+h4, h5, h6 {
+  font-weight: 700;
+  color: #333;
+}
